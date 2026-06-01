@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <AssemblyName>GreyDwarfTamer</AssemblyName>
+    <RootNamespace>GreyDwarfTamer</RootNamespace>
+    <LangVersion>9</LangVersion>
+    <Nullable>enable</Nullable>
+    <Configurations>Debug;Release</Configurations>
+    <!-- Fallback caso a variável de ambiente não esteja definida -->
+    <ValheimPath Condition="'$(VALHEIM_PATH)' != ''">$(VALHEIM_PATH)</ValheimPath>
+    <ValheimPath Condition="'$(VALHEIM_PATH)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Valheim</ValheimPath>
+  </PropertyGroup>
+
+  <!-- Copia a DLL compilada para a pasta de plugins do jogo após o build -->
+  <Target Name="CopyToPlugins" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)"
+          DestinationFolder="$(ValheimPath)\BepInEx\plugins\GreyDwarfTamer" />
+  </Target>
+
+  <!-- BepInEx & Harmony -->
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>$(ValheimPath)\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(ValheimPath)\BepInEx\core\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Assemblies do jogo Valheim -->
+  <ItemGroup>
+    <Reference Include="assembly_valheim">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\assembly_valheim.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="assembly_utils">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\assembly_utils.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Módulos Unity -->
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+  <Reference Include="Jotunn">
+    <HintPath>$(ValheimPath)\BepInEx\plugins\Jotunn\plugins\Jotunn.dll</HintPath>
+    <Private>false</Private>
+  </Reference>
+</ItemGroup>
+
+</Project>

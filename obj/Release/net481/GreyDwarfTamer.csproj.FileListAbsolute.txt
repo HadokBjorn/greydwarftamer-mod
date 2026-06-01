@@ -1,0 +1,18 @@
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\bin\Release\net481\GreyDwarfTamer.dll
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\bin\Release\net481\GreyDwarfTamer.pdb
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.dll
+C:\Program Files (x86)\Steam\steamapps\common\Valheim\BepInEx\plugins\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.pdb
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\bin\Release\net481\GreyDwarfTamer.dll
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\bin\Release\net481\GreyDwarfTamer.pdb
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.csproj.AssemblyReference.cache
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.AssemblyInfoInputs.cache
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.AssemblyInfo.cs
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.csproj.CoreCompileInputs.cache
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.dll
+C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Release\net481\GreyDwarfTamer.pdb
