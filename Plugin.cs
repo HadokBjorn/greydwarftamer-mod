@@ -17,7 +17,6 @@ namespace GreyDwarfTamer
         internal static ManualLogSource Log = null!;
 
         public static ConfigEntry<int> DwarfsPerTotem = null!;
-
         public static ConfigEntry<float> CollectionInterval = null!;
         public static ConfigEntry<float> BerrySearchRadius = null!;
         public static ConfigEntry<float> ChestSearchRadius = null!;
@@ -34,17 +33,18 @@ namespace GreyDwarfTamer
                 5,
                 "Número de anões por totem");
 
+            // ATUALIZADO: Intervalo de 3 minutos (180 segundos)
             CollectionInterval = Config.Bind(
                 "Collection",
                 "CollectionInterval",
-                300f,
-                "Intervalo entre coletas");
+                180f,
+                "Intervalo entre coletas (em segundos)");
 
             BerrySearchRadius = Config.Bind(
                 "Collection",
                 "BerrySearchRadius",
                 60f,
-                "Raio de busca de frutas");
+                "Raio de busca de frutas e drops");
 
             ChestSearchRadius = Config.Bind(
                 "Collection",
@@ -56,7 +56,7 @@ namespace GreyDwarfTamer
 
             PrefabManager.OnVanillaPrefabsAvailable += PieceRegistrar.RegisterTotem;
 
-            Log.LogInfo($"{PluginName} carregado!");
+            Log.LogInfo($"{PluginName} carregado com foco em recursos da floresta!");
         }
 
         private void OnDestroy()

@@ -7,18 +7,15 @@
     <LangVersion>9</LangVersion>
     <Nullable>enable</Nullable>
     <Configurations>Debug;Release</Configurations>
-    <!-- Fallback caso a variável de ambiente não esteja definida -->
     <ValheimPath Condition="'$(VALHEIM_PATH)' != ''">$(VALHEIM_PATH)</ValheimPath>
     <ValheimPath Condition="'$(VALHEIM_PATH)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Valheim</ValheimPath>
   </PropertyGroup>
 
-  <!-- Copia a DLL compilada para a pasta de plugins do jogo após o build -->
   <Target Name="CopyToPlugins" AfterTargets="Build">
     <Copy SourceFiles="$(TargetPath)"
           DestinationFolder="$(ValheimPath)\BepInEx\plugins\GreyDwarfTamer" />
   </Target>
 
-  <!-- BepInEx & Harmony -->
   <ItemGroup>
     <Reference Include="BepInEx">
       <HintPath>$(ValheimPath)\BepInEx\core\BepInEx.dll</HintPath>
@@ -30,7 +27,6 @@
     </Reference>
   </ItemGroup>
 
-  <!-- Assemblies do jogo Valheim -->
   <ItemGroup>
     <Reference Include="assembly_valheim">
       <HintPath>$(ValheimPath)\valheim_Data\Managed\assembly_valheim.dll</HintPath>
@@ -42,7 +38,6 @@
     </Reference>
   </ItemGroup>
 
-  <!-- Módulos Unity -->
   <ItemGroup>
     <Reference Include="UnityEngine">
       <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.dll</HintPath>
@@ -60,13 +55,17 @@
       <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>$(ValheimPath)\valheim_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 
   <ItemGroup>
-  <Reference Include="Jotunn">
-    <HintPath>$(ValheimPath)\BepInEx\plugins\Jotunn\plugins\Jotunn.dll</HintPath>
-    <Private>false</Private>
-  </Reference>
-</ItemGroup>
+    <Reference Include="Jotunn">
+      <HintPath>$(ValheimPath)\BepInEx\plugins\Jotunn\plugins\Jotunn.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
 
 </Project>

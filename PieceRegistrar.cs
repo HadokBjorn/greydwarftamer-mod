@@ -28,19 +28,18 @@ namespace GreyDwarfTamer
             var config = new PieceConfig
             {
                 Name = "Totem dos Anões",
-                Description = "Invoca anões cinzentos domesticados para coletar recursos.",
+                Description = "Invoca anões cinzentos domesticados para coletar recursos da Floresta Negra.",
                 PieceTable = "Hammer",
                 Category = "Misc",
                 Requirements = new[]
                 {
-                    new RequirementConfig { Item = "Wood",       Amount = 1, Recover = true },
-                    new RequirementConfig { Item = "TrollHide",  Amount = 2, Recover = true },
+                    new RequirementConfig { Item = "FineWood",  Amount = 10, Recover = true },
+                    new RequirementConfig { Item = "TrollHide", Amount = 15, Recover = true },
                 }
             };
 
             var customPiece = new CustomPiece("GreydwarfTotem", "piece_banner05", config);
 
-            // Tinge de verde para diferenciar visualmente
             foreach (var renderer in customPiece.PiecePrefab.GetComponentsInChildren<Renderer>())
             {
                 foreach (var mat in renderer.materials)
@@ -70,6 +69,26 @@ namespace GreyDwarfTamer
 
                 if (prefab.GetComponent<WorkerDwarfAI>() == null)
                     prefab.AddComponent<WorkerDwarfAI>();
+            }
+        }
+
+        // Modifica o tempo dos arbustos selvagens que encontrares pelo mundo
+        [HarmonyPatch(typeof(Pickable), "Awake")]
+        [HarmonyPostfix]
+        private static void SpeedUpBerriesGrowth(Pickable __instance)
+        {
+            string name = __instance.gameObject.name.ToLowerInvariant();
+
+            if (name.Contains("blueberry") || name.Contains("blueberries") ||
+                name.Contains("raspberry") || name.Contains("raspberries"))
+            {
+                var traverse = Traverse.Create(__instance);
+
+                var fieldMinuts = traverse.Field("m_respawnMinuts");
+                if (fieldMinuts.FieldExists()) fieldMinuts.SetValue(20);
+
+                var fieldMinutes = traverse.Field("m_respawnMinutes");
+                if (fieldMinutes.FieldExists()) fieldMinutes.SetValue(20);
             }
         }
     }
