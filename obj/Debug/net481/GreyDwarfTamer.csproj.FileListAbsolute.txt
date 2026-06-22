@@ -1,9 +1,0 @@
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.csproj.AssemblyReference.cache
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.AssemblyInfoInputs.cache
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.AssemblyInfo.cs
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.csproj.CoreCompileInputs.cache
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\bin\Debug\net481\GreyDwarfTamer.dll
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\bin\Debug\net481\GreyDwarfTamer.pdb
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.dll
-C:\Users\Esau\Desktop\personal\mods-valheim\GreyDwarfTamer\obj\Debug\net481\GreyDwarfTamer.pdb
